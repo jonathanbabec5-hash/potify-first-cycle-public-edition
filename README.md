@@ -5,7 +5,7 @@
 | If you are… | Start here | Try this |
 | --- | --- | --- |
 | A reader | [Open the free edition](https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition) | Read the opening and return to a passage. |
-| A listener | [Find the Grow Room recording](public/assets/the-soil-remembers-grow-room.mp3) | Hear the song alongside the book. |
+| A listener | [Play the Grow Room recording](https://potify-first-cycle.wile-e-coyot.chatgpt.site/assets/the-soil-remembers-grow-room.mp3) | Hear the song alongside the book. |
 | A developer | [Preview the frontend locally](#setup-and-usage) | Explore the reading and listening interface. NFT claims remain paused. |
 
 [Complete repository directory tree](docs/DIRECTORY.md)
